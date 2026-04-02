@@ -1,0 +1,29 @@
+# Build directories
+build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Pico SDK generated files
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+*.asm
+
+# VS Code
+.vscode/
+
+# Pico SDK (サブモジュールとして管理する場合は除外)
+pico-sdk/
+
+# OS
+.DS_Store
+Thumbs.db
