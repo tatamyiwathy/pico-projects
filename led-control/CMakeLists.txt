@@ -15,9 +15,7 @@ pico_enable_stdio_usb(led-control 1)
 pico_enable_stdio_uart(led-control 0)
 
 add_custom_target(flash
-    COMMAND sudo picotool reboot -f -u
-    COMMAND sleep 5
-    COMMAND sudo picotool load ${CMAKE_BINARY_DIR}/led-control.uf2
+    COMMAND sudo picotool load -f ${CMAKE_BINARY_DIR}/led-control.uf2
     COMMAND sudo picotool reboot
     DEPENDS led-control
 )

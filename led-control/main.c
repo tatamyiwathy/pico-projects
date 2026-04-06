@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "pico/stdlib.h"
 
 #define LED_PIN 15
@@ -13,5 +14,6 @@ int main() {
         sleep_ms(250);
         gpio_put(LED_PIN, 0);  // OFF
         sleep_ms(250);
+        printf("Hello from Pico\n");        
     }
 }
